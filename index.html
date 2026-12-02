@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Dec 20">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#5e1424">
+<meta name="theme-color" content="#140609">
 <title>Date Prep — Dec 20</title>
 <script>
 (function(){try{
@@ -22,156 +22,278 @@ var u=c.toDataURL('image/png');
 function add(rel,href){var l=document.createElement('link');l.rel=rel;l.href=href;document.head.appendChild(l)}
 add('apple-touch-icon',u);add('icon',u);
 var base=location.href.split('#')[0];
-var mf={name:'Date Prep — Dec 20',short_name:'Dec 20',start_url:base,scope:base,display:'standalone',background_color:'#5e1424',theme_color:'#5e1424',icons:[{src:u,sizes:'180x180',type:'image/png'}]};
+var mf={name:'Date Prep — Dec 20',short_name:'Dec 20',start_url:base,scope:base,display:'standalone',background_color:'#140609',theme_color:'#140609',icons:[{src:u,sizes:'180x180',type:'image/png'}]};
 add('manifest',URL.createObjectURL(new Blob([JSON.stringify(mf)],{type:'application/manifest+json'})));
 }catch(e){}})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#f7f2f0,#140609);--card:light-dark(#fff,#220c12);--ink:light-dark(#1d0a10,#f7ecee);
---mute:light-dark(#6f5560,#c9aab3);--wine:#5e1424;--wine2:light-dark(#7a1b30,#9b2a43);--acc:#ff5a6e;--line:light-dark(#ead9dd,#3a1820);--ok:light-dark(#1e7a52,#4cd295)}
+/*
+VOICE: an elite coach in your pocket. Short, sharp, a bit of hype.
+IDEA: a premiere ticket. Each day is a stub you tear off (complete) or tape back (reopen).
+PICTURE: the ticket with days left, a 20-stub film strip, and a daily ring that fills as you tick.
+COLOUR and TYPE: midnight wine ground, burgundy cards, coral accent, gold only for "complete"; Big Shoulders + DM Sans.
+LAYOUT: one phone column, native-style bottom tab bar.
+*/
+:root{color-scheme:dark;--bg:#120508;--bg2:#1c0a0f;--card:#230d13;--card2:#2d1219;--ink:#fbeff1;--mute:#c4a2ab;--dim:#8a6a73;
+--wine:#5e1424;--wine2:#9b2a43;--acc:#ff5a6e;--gold:#f2c46d;--line:#3a1820;--ok:#4cd295}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
-.wrap{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 96px)}
-h1,h2,.big{font-family:"Big Shoulders Display",Impact,sans-serif;letter-spacing:.01em;line-height:1.05;margin:0}
-h1{font-size:34px}h2{font-size:28px;margin:6px 0 10px}
+body{margin:0;background:radial-gradient(120% 60% at 50% -10%,#3a0c18 0,var(--bg) 60%) fixed;color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.wrap{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 100px)}
+h1,h2,.mq{font-family:"Big Shoulders Display",Impact,sans-serif;letter-spacing:.01em;line-height:1.05;margin:0}
+h1{font-size:34px}h2{font-size:28px;margin:22px 0 10px}h3{margin:0 0 6px;font-size:17px}
 .sub{color:var(--mute);font-size:14px;margin:4px 0 0}
-.ticket{position:relative;margin:16px 0 22px;background:var(--wine);color:#fff;border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) 118px;overflow:hidden;box-shadow:0 14px 30px -14px #5e1424aa}
-.ticket .l{padding:18px 18px 20px}.ticket .r{border-left:2px dashed #ffffff55;display:grid;place-items:center;text-align:center;padding:12px;background:#4a0f1c}
-.ticket::before,.ticket::after{content:"";position:absolute;right:108px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
+.ticket{position:relative;margin:14px 0 16px;background:linear-gradient(135deg,#7a1b30,#4a0f1c);border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) 116px;overflow:hidden;box-shadow:0 18px 40px -18px #000}
+.ticket .l{padding:16px 16px 18px}.ticket .r{border-left:2px dashed #ffffff40;display:grid;place-items:center;text-align:center;padding:10px;background:#00000026}
+.ticket::before,.ticket::after{content:"";position:absolute;right:106px;width:20px;height:20px;border-radius:50%;background:var(--bg)}
 .ticket::before{top:-10px}.ticket::after{bottom:-10px}
-.big{font-size:clamp(64px,22vw,96px);font-weight:900;color:#fff}
+.big{font-family:"Big Shoulders Display";font-size:clamp(64px,21vw,92px);font-weight:900;line-height:.95}
 .ticket small{display:block;font-size:13px;color:#f3c9d1}
-.ticket .tag{display:inline-block;background:var(--acc);color:#2a0710;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px;margin-top:8px}
-.prog{height:8px;background:#ffffff26;border-radius:99px;margin-top:12px;overflow:hidden}.prog i{display:block;height:100%;background:var(--acc);border-radius:99px;transition:width .4s}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 14px}
-.card h3{margin:0 0 4px;font-size:17px}.card p{margin:4px 0;color:var(--mute);font-size:15px}
-.chk{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
-.chk:first-of-type{border-top:0}
-.chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--wine2);border-radius:7px;display:grid;place-items:center;cursor:pointer}
-.chk input:checked{background:var(--wine2)}.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
-.chk input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.chk b{display:block;font-weight:500}.chk span span{display:block;color:var(--mute);font-size:14px}
-.chk input:checked+span b{text-decoration:line-through;color:var(--mute)}
-.day{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.day:first-child{border-top:0}
-.day .d{font-family:"Big Shoulders Display",sans-serif;font-weight:900;font-size:26px;line-height:1;color:var(--wine2);white-space:nowrap}
-.day .d small{display:block;font-family:"DM Sans";font-weight:500;font-size:12px;color:var(--mute)}
-.day.now .d{color:var(--acc)}.day.past{opacity:.55}
-.day .chk{border:0;padding:4px 0;min-height:36px}
+.tag{display:inline-block;background:var(--acc);color:#2a0710;font-weight:700;font-size:12px;padding:3px 10px;border-radius:99px;margin-top:8px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.stats div{background:#00000030;border-radius:10px;padding:6px 8px}.stats b{display:block;font-family:"Big Shoulders Display";font-size:24px;line-height:1}.stats span{font-size:11px;color:#f3c9d1}
+.strip{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;margin:0 0 18px}
+.strip button{all:unset;cursor:pointer;height:34px;border-radius:5px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-size:10px;color:var(--dim);font-weight:700}
+.strip button.done{background:var(--gold);border-color:var(--gold);color:#3a2300}
+.strip button.part{background:linear-gradient(to top,var(--wine2) var(--p),var(--card) var(--p))}
+.strip button.sel{outline:2px solid var(--acc);outline-offset:1px;color:var(--ink)}
+.strip button.fut{opacity:.45}
+.strip button:focus-visible{outline:2px solid var(--ink)}
+.dayhead{display:flex;align-items:center;gap:10px;margin:4px 0 12px}
+.dayhead .nav{all:unset;cursor:pointer;width:44px;height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.dayhead .nav:disabled{opacity:.3;cursor:default}
+.dayhead .nav svg{width:20px;height:20px}
+.dayhead .mid{flex:1;text-align:center}.dayhead .mid b{font-family:"Big Shoulders Display";font-size:26px;display:block;line-height:1}.dayhead .mid span{font-size:13px;color:var(--mute)}
+.ringrow{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:12px}
+.ring{width:64px;height:64px;flex:none}
+.ringrow p{margin:0;color:var(--mute);font-size:14px}.ringrow b{font-size:17px}
+.stamp{background:linear-gradient(135deg,#3b2a0c,#241806);border:1.5px solid var(--gold);border-radius:16px;padding:18px 16px;text-align:center;margin-bottom:12px}
+.stamp .mq{font-size:40px;color:var(--gold)}
+.stamp p{margin:4px 0 12px;color:#e8d3a8}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:0 0 12px}
+.card>p{margin:4px 0;color:var(--mute);font-size:15px}
+.grp{font-family:"Big Shoulders Display";font-weight:900;font-size:20px;color:var(--acc);margin:2px 0 2px;display:flex;justify-content:space-between;align-items:baseline}
+.grp small{font-family:"DM Sans";font-weight:500;font-size:12px;color:var(--dim)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
+.grp+.chk{border-top:0}
+.chk input{appearance:none;-webkit-appearance:none;flex:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--wine2);border-radius:7px;display:grid;place-items:center;cursor:pointer;transition:background .15s}
+.chk input:checked{background:var(--acc);border-color:var(--acc)}.chk input:checked::after{content:"";width:6px;height:11px;border:solid #2a0710;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.chk b{display:block;font-weight:500}.chk em{display:block;font-style:normal;color:var(--mute);font-size:14px}
+.chk input:checked+span b{text-decoration:line-through;color:var(--dim)}
+.chk .new{font-size:11px;font-weight:700;color:#2a0710;background:var(--gold);border-radius:99px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.water{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.glasses{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;flex:1}
+.glasses button{all:unset;cursor:pointer;height:34px;border-radius:4px 4px 8px 8px;border:2px solid #5b7fa8;position:relative;overflow:hidden}
+.glasses button.f{background:linear-gradient(to top,#4aa3ff 75%,transparent 75%)}
+.glasses button:focus-visible{outline:2px solid var(--ink)}
+.wbtn{all:unset;cursor:pointer;width:44px;height:44px;border-radius:12px;background:var(--card2);display:grid;place-items:center;font-weight:700;font-size:22px;flex:none}
+.wl{font-size:14px;color:var(--mute);margin-top:2px}
+.btn{font:inherit;font-weight:700;min-height:44px;padding:10px 18px;border:0;border-radius:12px;background:var(--acc);color:#2a0710;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold);border:1.5px solid var(--gold)}
+.btn.sm{min-height:40px;padding:8px 14px;font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+ul,ol{padding-left:20px;margin:6px 0}li{margin:4px 0}
+li b{color:var(--ink)}
+.card li{color:var(--mute)}.card li b,.card li strong{color:var(--ink)}
 .pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--acc);color:#2a0710;margin-left:6px;vertical-align:2px}
-.fits{display:grid;gap:12px}
-.fit{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center}
-.sw{height:96px;border-radius:12px;display:grid;grid-template-rows:1fr 1fr;overflow:hidden;border:1px solid var(--line)}
+.day{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.day .d{font-family:"Big Shoulders Display";font-weight:900;font-size:26px;line-height:1;color:var(--wine2);white-space:nowrap}
+.day .d small{display:block;font-family:"DM Sans";font-weight:500;font-size:12px;color:var(--dim)}
+.day.now .d{color:var(--acc)}.day.past{opacity:.55}
+.day .chk{border:0;padding:2px 0;min-height:36px}
+.time{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.time:first-of-type{border-top:0}
+.time>b{font-family:"Big Shoulders Display";font-size:20px;color:var(--acc);white-space:nowrap;line-height:1.2}
+.time .chk{border:0;padding:0;min-height:0}
+.fits{display:grid;gap:14px}
+.fit{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center}
+.sw{height:88px;border-radius:12px;display:grid;grid-template-rows:1fr 1fr;overflow:hidden;border:1px solid var(--line)}
 .opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .opt button{font:inherit;font-size:14px;min-height:40px;padding:6px 12px;border-radius:99px;border:1.5px solid var(--wine2);background:transparent;color:var(--ink);cursor:pointer}
-.opt button[aria-pressed=true]{background:var(--wine2);color:#fff}
-.warn{border-color:var(--acc);background:light-dark(#fff3f4,#2c0d14)}
-.warn li{margin:4px 0}
-ul{padding-left:20px;margin:6px 0}
+.opt button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#2a0710}
+.warn{border-color:var(--acc);background:#2c0d14}
+.stage{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.stage:first-of-type{border-top:0}
+.stage .n{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--card2);color:var(--mute)}
+.stage.on .n{background:var(--acc);color:#2a0710}.stage.ok .n{background:var(--ok);color:#06210f}
+.stage.lock{opacity:.5}
 .pain{display:flex;align-items:center;gap:12px;margin:8px 0}
 .pain input[type=range]{flex:1;accent-color:var(--acc);height:44px}
 .pain output{font-family:"Big Shoulders Display";font-weight:900;font-size:40px;width:44px;text-align:right}
-.btn{font:inherit;font-weight:700;min-height:44px;padding:10px 18px;border:0;border-radius:12px;background:var(--wine2);color:#fff;cursor:pointer}
 .bars{display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:12px;border-bottom:1px solid var(--line)}
-.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;color:var(--mute)}
+.bars div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:11px;color:var(--dim)}
 .bars i{display:block;width:100%;max-width:26px;background:var(--acc);border-radius:5px 5px 0 0;min-height:3px}
-nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom);z-index:5}
-nav button{font:inherit;font-size:13px;font-weight:500;min-height:58px;border:0;background:none;color:var(--mute);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:12px}
+.seg button{all:unset;cursor:pointer;text-align:center;padding:9px 4px;border-radius:9px;font-size:14px;font-weight:500;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--wine2);color:#fff;font-weight:700}
+nav{position:fixed;left:0;right:0;bottom:0;background:#1a080dee;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{font:inherit;font-size:12px;font-weight:500;min-height:58px;border:0;background:none;color:var(--dim);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
 nav button svg{width:22px;height:22px}
-nav button[aria-selected=true]{color:var(--wine2);font-weight:700}
-@media (prefers-color-scheme:dark){nav button[aria-selected=true]{color:var(--acc)}}
-section[hidden]{display:none}
-.note{font-size:13px;color:var(--mute);margin-top:6px}
+nav button[aria-selected=true]{color:var(--acc);font-weight:700}
+section[hidden],[hidden]{display:none!important}
+.note{font-size:13px;color:var(--dim);margin-top:6px}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 72px);transform:translateX(-50%) translateY(20px);background:var(--gold);color:#3a2300;font-weight:700;padding:10px 16px;border-radius:99px;opacity:0;transition:.25s;pointer-events:none;z-index:9;white-space:nowrap}
+.toast.show{opacity:1;transform:translateX(-50%)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Movie date prep</h1>
-  <p class="sub">Look good, smell good, feel good. And let that leg heal.</p>
+  <h1>Date prep · elite</h1>
+  <p class="sub" id="tagline">Your best version by the 20th. Tick it, stack the streak.</p>
 
-  <div class="ticket" aria-live="polite">
+  <div class="ticket">
     <div class="l">
-      <small>Admit two · Saturday</small>
-      <div style="font-family:'Big Shoulders Display';font-weight:900;font-size:30px;line-height:1.05">20 December</div>
+      <small>Admit two · Saturday premiere</small>
+      <div class="mq" style="font-weight:900;font-size:30px">20 December</div>
       <span class="tag" id="phase">Phase</span>
-      <div class="prog"><i id="progbar" style="width:0"></i></div>
-      <small id="progtxt" style="margin-top:6px"></small>
+      <div class="stats">
+        <div><b id="stStreak">0</b><span>day streak</span></div>
+        <div><b id="stDone">0</b><span>days complete</span></div>
+        <div><b id="stPrep">0%</b><span>prep tasks</span></div>
+      </div>
     </div>
     <div class="r"><div><div class="big" id="days">—</div><small id="dayslbl">days to go</small></div></div>
   </div>
 
+  <div class="strip" id="strip" aria-label="Days 1 to 20 December"></div>
+
+  <!-- TODAY -->
   <section id="today">
-    <h2>Today's checklist</h2>
-    <div class="card" id="dailyList"></div>
-    <div class="card">
-      <h3>Seated upper-body workout</h3>
-      <p>Your legs aren't needed. 2–3 rounds, rest when you need to.</p>
-      <ul>
-        <li>Push-ups against a wall or table: 10–15</li>
-        <li>Shoulder press sitting on a chair (dumbbells or water bottles): 12</li>
-        <li>Bicep curls sitting on a chair: 12</li>
-        <li>Bent-over rows sitting on a chair: 12</li>
-        <li>Crunches, knees bent, feet flat on the floor: 15</li>
-      </ul>
-      <p class="note">Skip leg raises and anything with straight legs until the hamstring has healed.</p>
+    <div class="dayhead">
+      <button class="nav" id="prevDay" aria-label="Previous day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="mid"><b id="dayTitle">Today</b><span id="daySub"></span></div>
+      <button class="nav" id="nextDay" aria-label="Next day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 5 7 7-7 7"/></svg></button>
     </div>
+
+    <div class="stamp" id="stamp" hidden>
+      <div class="mq">Day complete</div>
+      <p id="stampTxt">Every task done. That's elite.</p>
+      <div class="row" style="justify-content:center">
+        <button class="btn ghost sm" id="reopen">Reopen this day</button>
+        <button class="btn sm" id="toNext">Next day</button>
+      </div>
+    </div>
+
+    <div id="dayBody">
+      <div class="ringrow"><svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="none" stroke="#3a1820" stroke-width="7"/><circle id="ringArc" cx="32" cy="32" r="27" fill="none" stroke="#ff5a6e" stroke-width="7" stroke-linecap="round" stroke-dasharray="169.6" stroke-dashoffset="169.6" transform="rotate(-90 32 32)" style="transition:stroke-dashoffset .35s"/><text id="ringTxt" x="32" y="37" text-anchor="middle" font-family="Big Shoulders Display" font-weight="900" font-size="18" fill="#fbeff1">0%</text></svg>
+        <div><b id="ringHead">Let's go</b><p id="ringSub">Tick everything to complete the day.</p></div></div>
+      <div class="card" id="dailyList"></div>
+    </div>
+
+    <h2>Upper-body workout</h2>
+    <div class="card" id="workout"></div>
   </section>
 
+  <!-- PLAN -->
   <section id="plan" hidden>
-    <h2>The plan to the 20th</h2>
+    <h2 style="margin-top:4px">The 20-day plan</h2>
+    <p class="sub" style="margin-bottom:12px">One-time missions. Today's is highlighted.</p>
     <div class="card" id="planList"></div>
   </section>
 
-  <section id="fit" hidden>
-    <h2>The fit</h2>
-    <p class="sub" style="margin-bottom:12px">Pick your look. The app remembers it.</p>
-    <div class="card fits">
-      <div class="fit">
-        <div class="sw" aria-hidden="true"><div style="background:#111"></div><div style="background:#1f3556"></div></div>
-        <div><h3>Black turtleneck <span class="pill">My pick</span></h3><p>Most slimming, and it keeps you warm in a cold cinema.</p>
-          <div class="opt" data-g="tn"><button>Dark blue jeans</button><button>Mid-blue jeans</button><button>Charcoal trousers</button></div></div>
-      </div>
-      <div class="fit">
-        <div class="sw" aria-hidden="true"><div style="background:#6b2333"></div><div style="background:#16243a"></div></div>
-        <div><h3>Maroon overshirt + grey tee</h3><p>More casual, still looks put together.</p>
-          <div class="opt" data-g="os"><button>Dark indigo jeans</button><button>Black jeans</button></div></div>
-      </div>
+  <!-- GLOW -->
+  <section id="glow" hidden>
+    <div class="seg" role="group" aria-label="Glow-up section">
+      <button data-s="g-fit" aria-pressed="true">The fit</button>
+      <button data-s="g-groom" aria-pressed="false">Grooming</button>
+      <button data-s="g-food" aria-pressed="false">Food</button>
     </div>
-    <div class="card">
-      <h3>Rules for the jeans</h3>
-      <ul><li>Straight fit: not skinny, not baggy.</li><li>They should end at your ankle with little or no bunching.</li><li>Wear clean white sneakers with either top. Brown boots also work with the maroon one.</li><li>Do a full try-on by the 14th so there's time to fix anything.</li></ul>
+
+    <div id="g-fit">
+      <div class="card fits">
+        <div class="fit">
+          <div class="sw" aria-hidden="true"><div style="background:#0d0d0d"></div><div style="background:#1f3556"></div></div>
+          <div><h3>Black turtleneck <span class="pill">My pick</span></h3><p class="sub">Most slimming, sharpest look, warm in a cold cinema.</p>
+            <div class="opt" data-g="tn"><button>Dark blue jeans</button><button>Mid-blue jeans</button><button>Charcoal trousers</button></div></div>
+        </div>
+        <div class="fit">
+          <div class="sw" aria-hidden="true"><div style="background:#6b2333"></div><div style="background:#16243a"></div></div>
+          <div><h3>Maroon overshirt + grey tee</h3><p class="sub">Relaxed, still put together.</p>
+            <div class="opt" data-g="os"><button>Dark indigo jeans</button><button>Black jeans</button></div></div>
+        </div>
+      </div>
+      <div class="card"><h3>Fit rules</h3><ul>
+        <li><b>Jeans:</b> straight fit, not skinny, not baggy. Hem lands at the ankle with little or no bunching.</li>
+        <li><b>Turtleneck:</b> it should skim your body, not cling. Shoulder seams should sit right on your shoulders.</li>
+        <li><b>Overshirt:</b> wear it open over the tee. Sleeves can be pushed up a little.</li>
+        <li><b>Shoes:</b> clean white sneakers. Wipe the soles too. Brown boots also work with the maroon one.</li>
+        <li><b>Extras:</b> a simple watch, and a belt that matches your shoes if one shows.</li>
+        <li><b>Try-on by the 14th</b> so there's time to fix anything.</li></ul></div>
     </div>
-    <div class="card">
-      <h3>Smell and fresh breath</h3>
-      <ul><li>Shower right before, then deodorant.</li><li>Perfume: 2 sprays, neck and wrist. Too much in a closed cinema is a turn-off.</li><li>Brush your teeth and tongue, floss, use mouthwash. Lip balm daily from now on.</li><li>Carry mints. Skip onion, garlic and nachos at the movie.</li></ul>
+
+    <div id="g-groom" hidden>
+      <div class="card"><h3>Skin, every day</h3><ul>
+        <li><b>Morning:</b> face wash, moisturiser, sunscreen if you're going out.</li>
+        <li><b>Night:</b> face wash, then moisturiser.</li>
+        <li><b>Don't pick at spots.</b> Picking leaves marks that last longer than 19 days.</li></ul></div>
+      <div class="card"><h3>Lips: soft and smooth</h3><ul>
+        <li><b>Lip scrub 2–3 times a week</b> (the app schedules it): wet a soft toothbrush and brush your lips in small circles for 20–30 seconds, very gently. Rinse.</li>
+        <li><b>Lip balm straight after</b>, and every night before bed.</li>
+        <li><b>Not every day.</b> Over-scrubbing makes lips red and cracked, the opposite of what you want.</li>
+        <li><b>Water</b> is half the battle for lips. Hit your glasses.</li></ul></div>
+      <div class="card"><h3>Breath</h3><ul>
+        <li>Brush 2 minutes, twice a day, and <b>brush your tongue</b>. Most bad breath comes from the tongue.</li>
+        <li>Floss every night.</li>
+        <li>Mouthwash on the day.</li>
+        <li>Keep mints in your pocket. Skip onion, garlic and nachos at the movie.</li></ul></div>
+      <div class="card"><h3>Smell</h3><ul>
+        <li>Shower right before, then deodorant on dry skin.</li>
+        <li><b>Perfume: 2 sprays</b>, neck and one wrist. Don't rub your wrists together.</li>
+        <li>Everything you wear should be freshly washed, including the jacket.</li></ul></div>
+      <div class="card"><h3>Hair and details</h3><ul>
+        <li><b>Haircut on the 16th or 17th</b> so it settles. Ask for a clean taper and a neat neckline.</li>
+        <li>Trim or shave the day before, not the morning of, to avoid redness.</li>
+        <li>Nails short and clean. Clean eyebrows of stray hairs only if needed.</li>
+        <li><b>Posture:</b> shoulders back, chin level. It's the fastest way to look taller and leaner.</li></ul></div>
+    </div>
+
+    <div id="g-food" hidden>
+      <div class="card"><h3>The rules</h3><ul>
+        <li><b>No sugary drinks:</b> no cola, packaged juice or sweet chai refills. Water, chaas or nimbu pani without sugar instead.</li>
+        <li><b>Protein at every meal:</b> dal, paneer, eggs, chicken, curd, chana.</li>
+        <li><b>Half the plate sabzi or salad.</b> Normal portion of roti or rice.</li>
+        <li><b>Kitchen closes after dinner.</b> No late-night snacking.</li>
+        <li><b>Fried and packaged snacks:</b> once a week at most.</li>
+        <li><b>Don't skip meals or starve.</b> It makes your face look drained and tired.</li></ul></div>
+      <div class="card"><h3>Water: 10 glasses a day</h3><ul>
+        <li>One glass as soon as you wake up.</li>
+        <li>One glass before each meal.</li>
+        <li>Keep a bottle on your desk and finish it by lunch.</li>
+        <li>Pale yellow pee means you're on track.</li></ul></div>
+      <div class="card"><h3>Last 3 days (17–19 Dec)</h3><ul>
+        <li>Go easy on salty food: chips, pickles, namkeen, instant noodles. Salt makes your face puff up.</li>
+        <li>Extra water.</li>
+        <li>On the 20th, eat a light meal before the movie. Nothing heavy or gassy.</li></ul></div>
     </div>
   </section>
 
+  <!-- DAY OF -->
   <section id="dayof" hidden>
-    <h2>Saturday, 20 December</h2>
+    <h2 style="margin-top:4px">Saturday, 20 December</h2>
+    <p class="sub" style="margin-bottom:12px">The run of show. Times are before you leave.</p>
     <div class="card" id="dayofList"></div>
-    <div class="card"><h3>Remember</h3><p>She already said yes. Relax, listen to her, ask her questions and have fun. That counts for more than everything else on this list.</p></div>
+    <div class="card"><h3>At the movie</h3><ul>
+      <li>Arrive a few minutes before her. Buy the snacks and let her choose.</li>
+      <li>Phone on silent and in your pocket.</li>
+      <li>Ask what she thought of the movie afterwards. Then actually listen.</li></ul></div>
+    <div class="card"><h3>The real secret</h3><p>She already said yes. Relax, be yourself, make her laugh, ask about her. That counts for more than everything else in this app.</p></div>
   </section>
 
+  <!-- LEG -->
   <section id="leg" hidden>
-    <h2>Leg recovery</h2>
+    <h2 style="margin-top:4px">Leg recovery</h2>
+    <div class="card" id="stages"></div>
     <div class="card">
-      <h3>How bad is it today?</h3>
-      <p>0 = no pain, 10 = worst. Log once a day and track the trend.</p>
-      <div class="pain"><input type="range" id="painIn" min="0" max="10" step="1" value="5" aria-label="Pain from 0 to 10"><output id="painOut">5</output></div>
+      <h3>Pain today</h3>
+      <p>0 = none, 10 = worst. Log once a day.</p>
+      <div class="pain"><input type="range" id="painIn" min="0" max="10" step="1" value="3" aria-label="Pain from 0 to 10"><output id="painOut">3</output></div>
       <button class="btn" id="painSave">Save today</button>
       <div class="bars" id="bars"></div>
       <p class="note" id="painNote"></p>
-    </div>
-    <div class="card">
-      <h3>Do</h3>
-      <ul><li>Rest with a pillow under your knee so it stays slightly bent.</li><li>Ice for 15–20 minutes, 3–4 times a day, wrapped in a cloth.</li><li>Take short steps and avoid stairs and slopes.</li><li>Get it checked by a doctor or physio this week.</li></ul>
-      <h3 style="margin-top:10px">Don't</h3>
-      <ul><li>No stretching, no sitting with your legs straight out, no lifting your straight leg.</li><li>No vibration plate, tennis or running yet.</li><li>No heat or deep massage for the first couple of days.</li></ul>
     </div>
     <div class="card warn">
       <h3>See a doctor today if</h3>
@@ -181,11 +303,13 @@ section[hidden]{display:none}
   </section>
 </div>
 
+<div class="toast" id="toast"></div>
+
 <nav role="tablist" aria-label="Sections">
-  <button role="tab" data-t="today" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/></svg>Today</button>
+  <button role="tab" data-t="today" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/></svg>Daily</button>
   <button role="tab" data-t="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Plan</button>
-  <button role="tab" data-t="fit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3 3 7l3 3 2-1v12h8V9l2 1 3-3-5-4c-1 2-2.5 3-4 3S9 5 8 3Z"/></svg>Fit</button>
-  <button role="tab" data-t="dayof"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z" transform="translate(0 2)"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg>Day of</button>
+  <button role="tab" data-t="glow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/></svg>Glow-up</button>
+  <button role="tab" data-t="dayof"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V6H3z"/><path d="M14 8v8" stroke-dasharray="2 2"/></svg>Day of</button>
   <button role="tab" data-t="leg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg>Leg</button>
 </nav>
 
@@ -193,83 +317,172 @@ section[hidden]{display:none}
 {
 const KEY='aryanDatePrep1';
 let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+S.done=S.done||{};S.pain=S.pain||{};S.fit=S.fit||{};S.water=S.water||{};S.closed=S.closed||{};S.open=S.open||{};S.stage=S.stage||1;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-S.done=S.done||{};S.pain=S.pain||{};S.fit=S.fit||{};
+const $=id=>document.getElementById(id);
 const pad=n=>String(n).padStart(2,'0');
 const dk=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-const DATE=new Date(2026,11,20);
-const DAY=864e5;const left=Math.round((DATE-today)/DAY);
-const tk=dk(today);
+const D=n=>new Date(2026,11,n);
+const DATE=D(20),DAY=864e5;const left=Math.round((DATE-today)/DAY);const tk=dk(today);
+const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],wdl=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const WGOAL=10;
+let sel=Math.min(20,Math.max(1,today.getMonth()===11&&today.getFullYear()===2026?today.getDate():(today<D(1)?1:20)));
+const toast=t=>{const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),1800)};
 
-const daysEl=document.getElementById('days'),lbl=document.getElementById('dayslbl');
-if(left>0){daysEl.textContent=left;lbl.textContent=left===1?'day to go':'days to go'}
-else if(left===0){daysEl.textContent='0';lbl.textContent="It's today"}
-else{daysEl.textContent='✓';lbl.textContent='Done'}
-const phase=left>13?'Heal + clean up':left>5?'Build + sort the fit':left>0?'Final polish':left===0?'Showtime':'Hope it went great';
-document.getElementById('phase').textContent=phase;
+/* ---------- daily tasks (vary by day) ---------- */
+const lipDay=n=>[2,5,8,11,14,17,19].includes(n);
+const tasksFor=n=>{
+  const legTxt=S.stage>=3?['Leg check-in','Walk normally, note any pain in the Leg tab']:S.stage===2?['Gentle leg exercises','Heel presses and easy glute bridges, pain-free only']:['Ice the leg 3 times','15–20 min each, knee slightly bent on a pillow'];
+  const g=[
+   ['Morning','',[
+    ['m-water','Glass of water as soon as you wake up',''],
+    ['m-face','Face wash, moisturiser, sunscreen','Sunscreen if you go out'],
+    ['m-teeth','Brush teeth and tongue','2 full minutes'],
+    ['m-post','Posture reset','10 wall angels: back flat on a wall, slide arms up and down'],
+    ['m-food','Protein breakfast','Eggs, paneer, curd, chilla, or dal with roti']]],
+   ['Day','',[
+    ['water','Drink '+WGOAL+' glasses of water','Tap a glass each time you drink one'],
+    ['d-sugar','No sugary drinks','Water, chaas or nimbu pani without sugar'],
+    ['d-lunch','Home lunch with protein and half a plate of sabzi',''],
+    ['d-work','Upper-body workout','Below this list'],
+    ['d-leg',legTxt[0],legTxt[1]]]],
+   ['Night','',[
+    ['n-kitchen','Kitchen closed after dinner','No late-night snacking'],
+    ['n-face','Face wash and moisturiser',''],
+    ...(lipDay(n)?[['n-lipscrub','Lip scrub','Soft wet toothbrush, small gentle circles, 20–30 sec. Then balm','new']]:[]),
+    ['n-balm','Lip balm before bed',''],
+    ['n-floss','Brush and floss',''],
+    ['n-rest',S.stage>=3?'Lay tomorrow out':'Rest the leg with a pillow under your knee',S.stage>=3?'Clothes and water bottle ready':'']]]];
+  return g};
+const flat=n=>tasksFor(n).flatMap(g=>g[2]);
+const key=(n,id)=>'d:'+dk(D(n))+':'+id;
+const isDone=(n,id)=>id==='water'?(S.water[dk(D(n))]||0)>=WGOAL:!!S.done[key(n,id)];
+const pct=n=>{const t=flat(n);return t.filter(x=>isDone(n,x[0])).length/t.length};
+const complete=n=>pct(n)===1&&!S.open[dk(D(n))];
 
-const daily=[
-['water','No sugary drinks today','Water, chaas, nimbu pani without sugar'],
-['food','Home food with protein','Half the plate sabzi or salad, plus dal, paneer, eggs or chicken'],
-['junk','No late-night snacking or fried food',''],
-['work','Seated upper-body workout','See below'],
-['ice','Iced the leg 3 times','15–20 min each, knee slightly bent'],
-['skin','Face wash, moisturiser, lip balm',''],
-['post','Posture check','Shoulders back, chin level'],
-['teeth','Brushed teeth and tongue twice, flossed','']];
-const chk=(id,b,s,on)=>`<label class="chk"><input type="checkbox" data-id="${id}" ${on?'checked':''}><span><b>${b}</b>${s?`<span>${s}</span>`:''}</span></label>`;
-const renderDaily=()=>{document.getElementById('dailyList').innerHTML=daily.map(([k,b,s])=>chk('d:'+tk+':'+k,b,s,S.done['d:'+tk+':'+k])).join('')};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const chk=(id,b,s,on,badge)=>'<label class="chk"><input type="checkbox" data-id="'+id+'"'+(on?' checked':'')+'><span><b>'+esc(b)+(badge?'<span class="new">Scrub day</span>':'')+'</b>'+(s?'<em>'+esc(s)+'</em>':'')+'</span></label>';
 
+const renderDay=()=>{
+  const d=D(sel),dkey=dk(d);
+  $('dayTitle').textContent=sel===today.getDate()&&d.getTime()===today.getTime()?'Today':wdl[d.getDay()];
+  $('daySub').textContent=sel+' December · Day '+sel+' of 20'+(lipDay(sel)?' · lip scrub day':'');
+  $('prevDay').disabled=sel<=1;$('nextDay').disabled=sel>=20;
+  const c=complete(sel);$('stamp').hidden=!c;$('dayBody').hidden=c;
+  if(c)$('stampTxt').textContent=d.getTime()>=today.getTime()?'Every task done. That\'s elite.':'Locked in. Every task was done.';
+  $('dailyList').innerHTML=tasksFor(sel).map(([g,,ts])=>'<div class="grp">'+g+'<small>'+ts.filter(t=>isDone(sel,t[0])).length+'/'+ts.length+'</small></div>'+ts.map(t=>t[0]==='water'?waterRow(dkey):chk('t:'+t[0],t[1],t[2],isDone(sel,t[0]),t[3])).join('')).join('');
+  const p=pct(sel);$('ringArc').style.strokeDashoffset=(169.6*(1-p)).toFixed(1);$('ringTxt').textContent=Math.round(p*100)+'%';
+  const rem=flat(sel).filter(t=>!isDone(sel,t[0])).length;
+  $('ringHead').textContent=p===0?'Let\'s go':p<.5?'Building':p<1?'Almost there':'Done';
+  $('ringSub').textContent=rem?rem+' task'+(rem>1?'s':'')+' left to complete the day.':'Reopened. Untick anything you missed. Re-tick it to lock the day again.';
+  renderStrip();renderStats()};
+const waterRow=dkey=>{const w=S.water[dkey]||0;let g='';for(let i=0;i<WGOAL;i++)g+='<button data-w="'+(i+1)+'" class="'+(i<w?'f':'')+'" aria-label="'+(i+1)+' glasses"></button>';
+  return '<div class="water"><div style="flex:1"><b style="font-weight:500">Water</b><div class="glasses">'+g+'</div><div class="wl">'+w+' of '+WGOAL+' glasses'+(w>=WGOAL?' · hydrated':'')+'</div></div><button class="wbtn" data-wadd="1" aria-label="Add a glass">+</button></div>'};
+
+const checkComplete=()=>{const dkey=dk(D(sel));
+  if(pct(sel)===1){delete S.open[dkey];save();toast('Day '+sel+' complete. Elite.')}};
+
+$('dailyList').addEventListener('change',e=>{const id=e.target.dataset.id;if(!id)return;const k=key(sel,id.slice(2));
+  if(e.target.checked)S.done[k]=1;else delete S.done[k];save();checkComplete();renderDay()});
+$('dailyList').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const dkey=dk(D(sel));let w=S.water[dkey]||0;
+  if(b.dataset.wadd)w=Math.min(WGOAL,w+1);else if(b.dataset.w){const n=+b.dataset.w;w=(w===n)?n-1:n}
+  S.water[dkey]=w;save();checkComplete();renderDay()});
+$('reopen').addEventListener('click',()=>{S.open[dk(D(sel))]=true;save();renderDay();toast('Day reopened. Edit away')});
+$('toNext').addEventListener('click',()=>{if(sel<20){sel++;renderDay()}});
+$('prevDay').addEventListener('click',()=>{if(sel>1){sel--;renderDay()}});
+$('nextDay').addEventListener('click',()=>{if(sel<20){sel++;renderDay()}});
+
+const renderStrip=()=>{let h='';for(let n=1;n<=20;n++){const d=D(n),p=pct(n),c=complete(n);
+  const cls=[c?'done':p>0?'part':'',n===sel?'sel':'',d>today?'fut':''].join(' ');
+  h+='<button class="'+cls+'" style="--p:'+Math.round(p*100)+'%" data-n="'+n+'" aria-label="'+n+' December'+(c?', complete':'')+'">'+n+'</button>'}
+  $('strip').innerHTML=h};
+$('strip').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel=+b.dataset.n;show('today');renderDay()});
+
+const renderStats=()=>{let done=0;for(let n=1;n<=20;n++)if(complete(n))done++;
+  let st=0;let n=Math.min(20,today.getDate());if(today.getMonth()===11){if(!complete(n))n--;while(n>=1&&complete(n)){st++;n--}}
+  $('stStreak').textContent=st;$('stDone').textContent=done;
+  const ids=plan.map(p=>'p:'+p[0]).concat(dayof.map((_,i)=>'x:'+i));
+  $('stPrep').textContent=Math.round(ids.filter(i=>S.done[i]).length/ids.length*100)+'%'};
+
+/* ---------- workout ---------- */
+const renderWorkout=()=>{const wk=sel<=7?1:sel<=14?2:3;const rounds=wk===1?2:3;
+  const ex=[['Push-ups (wall or table, or knees when ready)',wk===3?'15':'10–12','Slow down, slow up'],
+    ['Shoulder press, sitting','12','Dumbbells or full water bottles'],
+    ['Bent-over rows, sitting','12 each arm','Squeeze your shoulder blades'],
+    ['Bicep curls, sitting','12',''],
+    ['Tricep dips off a sturdy chair (knees bent)','10','Feet flat, small range'],
+    ['Crunches, knees bent, feet flat','15','No leg raises yet'],
+    ['Dead bug, arms only','10 each side','Lower back pressed into the floor']];
+  $('workout').innerHTML='<p><b style="color:var(--ink)">Week '+wk+':</b> '+rounds+' rounds'+(wk===3?', slower reps, 45 sec rest':', 60 sec rest')+'. Do it 5 days a week.</p><ol>'+ex.map(e=>'<li><b>'+e[0]+'</b>: '+e[1]+(e[2]?' · '+e[2]:'')+'</li>').join('')+'</ol><p class="note">Nothing that loads the hamstring until the Leg tab says stage 3. Chest and shoulders are what show in the turtleneck anyway.</p>'};
+
+/* ---------- plan ---------- */
 const plan=[
-[1,'Start clean eating and the leg rest routine','Tell your parents about the leg'],
-[2,'Get the leg checked by a doctor or physio',''],
+[1,'Start clean eating and the leg routine','Tell your parents about the leg'],
+[2,'Get the leg checked by a doctor or physio','Even if it feels better'],
+[3,'Check your skincare kit','Face wash, moisturiser, sunscreen, lip balm, soft toothbrush for lips'],
 [4,'Check you own the right jeans','If not, buy straight-fit dark jeans'],
-[7,'Week 1 check-in','Is the leg better? Walking easier?'],
-[8,'Gentle leg loading if walking is pain-free','Heel presses into the floor, then easy glute bridges. Only if the physio agrees'],
-[10,'Book the movie tickets','Plan food or a walk after'],
-[12,'Buy mints, lip balm, check your perfume',''],
-[14,'Full outfit try-on','Fit, length, shoes. Fix anything now'],
-[16,'Haircut','Gives it a few days to settle'],
-[18,'Wash and iron the outfit, clean the shoes',''],
-[19,'Go easy on salt, trim nails, lay the outfit out','Extra water'],
+[6,'Order anything missing','Perfume, white sneakers, belt'],
+[7,'Week 1 review','Leg better? Water every day? Move to week 2 workout'],
+[10,'Book the movie tickets','Choose seats and plan food or a walk after'],
+[12,'Buy mints, mouthwash, check your perfume',''],
+[14,'Full outfit try-on','Fit, length, shoes. Fix anything now · Week 2 review'],
+[16,'Haircut','Clean taper, neat neckline'],
+[17,'Start the low-salt days','Chips, pickles, namkeen, instant noodles off'],
+[18,'Wash and iron the outfit, clean the shoes','Soles too'],
+[19,'Trim or shave, nails, lay the outfit out','Lip scrub tonight · extra water'],
 [20,'Date day','Open the Day of tab']];
-const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-const renderPlan=()=>{document.getElementById('planList').innerHTML=plan.map(([d,b,s])=>{
-  const dt=new Date(2026,11,d),id='p:'+d,cls=dk(dt)===tk?'now':dt<today?'past':'';
-  return `<div class="day ${cls}"><div class="d">${d} Dec<small>${wd[dt.getDay()]}</small></div><div>${chk(id,b,s,S.done[id])}</div></div>`}).join('')};
+const renderPlan=()=>{$('planList').innerHTML=plan.map(([d,b,s])=>{const dt=D(d),id='p:'+d,cls=dt.getTime()===today.getTime()?'now':dt<today?'past':'';
+  return '<div class="day '+cls+'"><div class="d">'+d+' Dec<small>'+wd[dt.getDay()]+'</small></div><div>'+chk(id,b,s,S.done[id])+'</div></div>'}).join('')};
 
+/* ---------- day of ---------- */
 const dayof=[
-['Shower, then deodorant',''],['Brush teeth and tongue, floss, mouthwash',''],['Lip balm',''],
-['Outfit on, shoes clean',''],['Perfume: 2 sprays only','Neck and wrist'],['Phone charged, wallet, tickets',''],
-['Mints in your pocket',''],['Leave early, arrive a few minutes before her',''],
-['At the movie: skip onion, garlic, nachos','Sip water'],['Put the phone away, pay attention to her','']];
-const renderDayof=()=>{document.getElementById('dayofList').innerHTML=dayof.map(([b,s],i)=>chk('x:'+i,b,s,S.done['x:'+i])).join('')};
+['3 hrs','Light meal','Nothing heavy, no onion or garlic'],
+['2 hrs','Shower, then deodorant','Face wash in the shower'],
+['1 hr 45','Skincare and lips','Moisturiser, lip balm. Quick gentle lip brush if lips feel dry'],
+['1 hr 30','Hair styled','Small amount of product, nothing crunchy'],
+['1 hr','Brush teeth and tongue, floss, mouthwash',''],
+['45 min','Outfit on','Lint-roll the turtleneck if it picks up fluff'],
+['40 min','Perfume: 2 sprays','Neck and one wrist. Then stop'],
+['30 min','Pockets check','Phone charged, wallet, tickets, mints, lip balm'],
+['Leave','Leave early','Arrive a few minutes before her']];
+const renderDayof=()=>{$('dayofList').innerHTML=dayof.map(([t,b,s],i)=>'<div class="time"><b>'+t+'</b>'+chk('x:'+i,b,s,S.done['x:'+i])+'</div>').join('')};
 
-const progress=()=>{const ids=plan.map(p=>'p:'+p[0]).concat(dayof.map((_,i)=>'x:'+i));
-  const n=ids.filter(i=>S.done[i]).length;
-  document.getElementById('progbar').style.width=Math.round(n/ids.length*100)+'%';
-  document.getElementById('progtxt').textContent=n+' of '+ids.length+' prep tasks done'};
+document.addEventListener('change',e=>{const id=e.target.dataset&&e.target.dataset.id;if(!id||id.startsWith('t:'))return;
+  if(e.target.checked)S.done[id]=1;else delete S.done[id];save();renderStats()});
 
-document.addEventListener('change',e=>{const id=e.target.dataset&&e.target.dataset.id;if(!id)return;
-  if(e.target.checked)S.done[id]=1;else delete S.done[id];save();progress()});
-
+/* ---------- fit ---------- */
 document.querySelectorAll('.opt').forEach(g=>{const k=g.dataset.g;const bs=[...g.querySelectorAll('button')];
   const paint=()=>bs.forEach((b,i)=>b.setAttribute('aria-pressed',S.fit[k]===i?'true':'false'));
   bs.forEach((b,i)=>b.addEventListener('click',()=>{S.fit[k]=S.fit[k]===i?undefined:i;save();paint()}));paint()});
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.seg button').forEach(x=>{x.setAttribute('aria-pressed',x===b?'true':'false');$(x.dataset.s).hidden=x!==b})}));
 
-const pin=document.getElementById('painIn'),pout=document.getElementById('painOut');
+/* ---------- leg ---------- */
+const stages=[
+['Protect','Pain when walking or straightening the leg.',['Ice 3–4 times a day','Pillow under the knee when resting','No stretching, no straight-leg lifts','Short steps, avoid stairs'],'I can walk and straighten my leg with little or no pain'],
+['Gentle loading','You can straighten it without pain. Start waking the muscle up, slowly.',['Heel presses: lie down, knee bent, press heel into the floor 5–10 sec, 10 times','Glute bridges: 2 sets of 10, stop if the hamstring hurts','Normal walking, a bit more each day','Still no stretching, running or tennis'],'Bridges and normal walking feel pain-free'],
+['Build back','Pain-free day to day. Rebuild before sport.',['Single-leg bridges, slow','Gentle hamstring curls lying down (no weight)','Brisk walking, then easy jogging when pain-free','Tennis only after you can jog and sprint without pain. Ask the physio'],'']];
+const renderStages=()=>{$('stages').innerHTML='<h3>Where you are</h3>'+stages.map(([t,d,list,next],i)=>{const n=i+1,cls=n<S.stage?'ok':n===S.stage?'on':'lock';
+  return '<div class="stage '+cls+'"><div class="n">'+(n<S.stage?'✓':n)+'</div><div><b>Stage '+n+': '+t+'</b><p class="sub" style="margin:2px 0 4px">'+d+'</p>'+(n===S.stage?'<ul>'+list.map(l=>'<li>'+l+'</li>').join('')+'</ul>'+(next?'<button class="btn sm" data-up="1" style="margin-top:6px">'+next+'</button>':''):'')+(n===S.stage&&n>1?' <button class="btn ghost sm" data-down="1" style="margin-top:6px">Go back a stage</button>':'')+'</div></div>'}).join('');};
+$('stages').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.up)S.stage=Math.min(3,S.stage+1);if(b.dataset.down)S.stage=Math.max(1,S.stage-1);save();renderStages();renderDay();toast('Stage '+S.stage)});
+const pin=$('painIn'),pout=$('painOut');
 if(S.pain[tk]!=null)pin.value=S.pain[tk];pout.textContent=pin.value;
 pin.addEventListener('input',()=>pout.textContent=pin.value);
-const renderBars=()=>{const days=[];for(let i=6;i>=0;i--){days.push(new Date(today.getFullYear(),today.getMonth(),today.getDate()-i))}
-  document.getElementById('bars').innerHTML=days.map(d=>{const v=S.pain[dk(d)];
-    return `<div><i style="height:${v==null?0:v*10}%;${v==null?'opacity:.25':''}"></i>${d.getDate()}</div>`}).join('');
-  const ks=Object.keys(S.pain).sort();const note=document.getElementById('painNote');
+const renderBars=()=>{const days=[];for(let i=6;i>=0;i--)days.push(new Date(today.getFullYear(),today.getMonth(),today.getDate()-i));
+  $('bars').innerHTML=days.map(d=>{const v=S.pain[dk(d)];return '<div><i style="height:'+(v==null?0:v*10)+'%;'+(v==null?'opacity:.25':'')+'"></i>'+d.getDate()+'</div>'}).join('');
+  const ks=Object.keys(S.pain).sort();
   if(ks.length>=3){const a=S.pain[ks[ks.length-3]],b=S.pain[ks[ks.length-1]];
-    note.textContent=b<a?'Trending down. Keep doing what you are doing.':b>a?'Getting worse. Get it checked by a doctor.':'Not changing yet. If it stays like this, see a doctor or physio.'}
-  else note.textContent='Log a few days to see the trend.'};
-document.getElementById('painSave').addEventListener('click',()=>{S.pain[tk]=+pin.value;save();renderBars();
-  const b=document.getElementById('painSave');b.textContent='Saved';setTimeout(()=>b.textContent='Save today',1200)});
+    $('painNote').textContent=b<a?'Trending down. Keep doing what you are doing.':b>a?'Getting worse. Get it checked by a doctor.':'Not changing yet. If it stays like this, see a doctor or physio.'}
+  else $('painNote').textContent='Log a few days to see the trend.'};
+$('painSave').addEventListener('click',()=>{S.pain[tk]=+pin.value;save();renderBars();toast('Pain logged')});
+
+/* ---------- ticket + tabs ---------- */
+if(left>0)$('tagline').textContent=left+(left===1?' day':' days')+' to your best version. Tick it, stack the streak.';
+if(left>0){$('days').textContent=left;$('dayslbl').textContent=left===1?'day to go':'days to go'}
+else if(left===0){$('days').textContent='0';$('dayslbl').textContent='It\'s today'}
+else{$('days').textContent='✓';$('dayslbl').textContent='Done'}
+$('phase').textContent=left>13?'Phase 1 · Heal + clean up':left>5?'Phase 2 · Build + sort the fit':left>0?'Phase 3 · Final polish':left===0?'Showtime':'Hope it went great';
 
 const tabs=[...document.querySelectorAll('nav button')];
 const show=t=>{tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t?'true':'false'));
@@ -277,7 +490,10 @@ const show=t=>{tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t?'t
 tabs.forEach(b=>b.addEventListener('click',()=>{show(b.dataset.t);try{history.replaceState(null,'','#'+b.dataset.t)}catch(e){}}));
 const h=location.hash.slice(1);if(tabs.some(b=>b.dataset.t===h))show(h);else if(left===0)show('dayof');
 
-renderDaily();renderPlan();renderDayof();progress();renderBars();
+const _rd=renderDay;
+renderWorkout();renderPlan();renderDayof();renderStages();renderBars();renderDay();
+['prevDay','nextDay','toNext'].forEach(id=>$(id).addEventListener('click',renderWorkout));
+$('strip').addEventListener('click',renderWorkout);
 }
 </script>
 </body>
